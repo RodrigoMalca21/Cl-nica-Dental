@@ -1,0 +1,303 @@
+<!-- Representa la versión 5 del lenguaje HTML -->
+<!DOCTYPE html>
+
+<!-- Representa la ventana del navegador -->
+<html lang="es">
+
+<!-- Configuración de la página -->
+<head>
+    <!-- Conjunto de caracteres del idioma español -->
+    <meta charset="UTF-8">
+    
+    <!-- Habilita el diseño web CSS responsive -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Título de la pestaña en el navegador -->
+    <title>Clinicadentalsonrisas</title>
+
+    <!-- Enlazar el HTML con la hoja de estilos CSS externa -->
+    <link rel="stylesheet" href="assets/css/styles.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+    <!-- Enlazar el HTML con la librería de iconos de font-awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+
+    <!-- Enlazar el HTML con el favicon -->
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+</head>
+
+<!-- Contenido de la página -->
+<body>
+    <!-- Barra superior (top-bar) -->
+    <header id="top-bar">
+        <div class="container">
+            <!-- Flexbox del top-bar -->
+            <div class="top-bar-flex">
+                <!-- Contactos -->
+                <div class="top-contacto">
+                    <!-- Teléfono -->
+                    <a href="tel:+51912345678">
+                        <i class="fa-solid fa-phone"></i>
+                        (+51) 912-345-678
+                    </a>
+                    <!-- Correo electrónico -->
+                    <a href="mailto:citas@clinicadentalsonrisas.com.pe?subject=Información">
+                        <i class="fa-solid fa-envelope"></i>
+                        citas@clinicadentalsonrisas.com.pe
+                    </a>
+                </div>
+
+                <!-- Redes sociales -->
+                <div class="top-rs">
+                    <a target="_blank" href="https://facebook.com">
+                        <i class="fa-brands fa-facebook fa-xl"></i>
+                    </a>
+                    <a target="_blank" href="https://instagram.com">
+                        <i class="fa-brands fa-instagram fa-xl"></i>
+                    </a>
+                    <a target="_blank" href="https://tiktok.com">
+                        <i class="fa-brands fa-tiktok fa-xl"></i>
+                    </a>
+                    <a target="_blank" href="https://whatsapp.com">
+                        <i class="fa-brands fa-whatsapp fa-xl"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+
+    <!-- Cabecera de página -->
+    <header id="cabecera" class="padding-xs">
+        <div class="container">
+            <div class="nav-bar">
+                <div class="logo-ancho">
+                    <a href="index.html" title="Inicio">
+                        <img class="img-fluid" src="assets/img/logo-demo.jpg" alt="">
+                    </a>
+                </div>
+
+                <!-- Botón hamburguesa (para pantallas móviles) -->
+                <div class="nav-menu-toggle">
+                    <i class="fa-solid fa-bars" title="Menú"></i>
+                </div>
+
+
+                <div class="nav-menu">
+                    <a href="index.html">Inicio</a>
+                    <a href="nosotros.html">Nosotros</a>
+                    <a href="servicios.html">Servicios</a>
+                    <a href="testimonios.html">Testimonios</a>
+                    <a href="blog.html">Blog</a>
+                    <a href="contactanos.html" aria-current="page">Contáctanos</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Contenido principal de la página -->
+    <main>
+        <!-- Sección de título de página -->
+        <section class="page-title">
+            <div class="container">
+                <h1>Contáctanos</h1>
+                <p>Conoce todos nuestros canales de contacto</p>
+                <nav>
+                    <i class="fa-solid fa-location-dot"></i>
+                    <a href="index.html">Inicio</a> / Contáctanos
+                </nav>
+            </div>
+        </section>
+
+        <!-- Registro contactanos -->
+        <section id="registro-contactanos" class="padding-xl">
+            <div class="container">
+                <h2>Contáctanos y Reserva tu Cita</h2>
+                <h3>Estamos listos para cuidar de tu sonrisa. Escríbenos, llámanos o visítanos en nuestro consultorio.</h3>
+                <form id="form-contactanos">
+                    <!-- Caja flexbox -->
+                     <div class="form-flex">
+                        <!-- Campos de formulario -->
+                        <!-- Campo Servicio -->
+                        <div class="form-col-50">
+                            <select class="format-control" name="" id="" required>
+                                <option value="" selected hidden>Escoja un Servicio</option>
+                                <option value="S01">Ortodoncia</option>
+                                <option value="S02">Blanquiamiento</option>
+                                <option value="S03">Limpieza Dental</option>
+                                <option value="S04">Implantes</option>
+                            </select>
+                        </div>
+                        <!-- Campo Nombre completo -->
+                        <div class="form-col-50">
+                            <input class="format-control" type="text" required placeholder="Nombre completo">
+                        </div>
+                        <!-- Campo Correo electrónico -->
+                        <div class="form-col-50">
+                            <input class="format-control" type="email" required placeholder="Correo electrónico">
+                        </div>
+                        <!-- Campo Telefono -->
+                        <div class="form-col-50">
+                            <input class="format-control" type="tel" required placeholder="Número de Celular: Ej. 987654321">
+                        </div>
+                        <!-- Campo Asunto -->
+                        <div class="form-col-100">
+                            <textarea class="format-control form-noresize" name="" id="" placeholder="Asunto" required cols="40" rows="6"></textarea>
+                        </div>
+                        <!-- Campo Captcha -->
+                        <div class="form-col-100">
+                            <input class="format-control" type="text" required placeholder="10+5=?">
+                        </div>
+                        <!-- Campo Términos y condiciones -->
+                        <div class="form-col-100">
+                            <input type="checkbox" required>
+                            <label for="">
+                                Declaro expresamente haber leído y aceptado las
+                                <a class="format-link"  href="#politicas">Políticas de Privacidad.</a>
+                            </label>
+                        </div>
+                        <!-- Botón Enviar mensaje -->
+                        <div class="form-col-100">
+                            <button class="format-submit" type="submit">Enviar mensaje</button>
+                        </div>
+                     </div>
+                </form>
+            </div>
+        </section>
+
+        <!-- Preguntas frecuentes -->
+        <section id="preguntas-contactanos" class="padding-xl">
+            <div class="container">
+                <h2>Preguntas Frecuentes</h2>
+                <h3>Resolvemos tus principales dudas antes de tu visita a Clínica Dental Sonrisas.</h3>
+                <div class="seccion-contactanos-grid">
+                    <article class="seccion-contactanos-item">
+                        <h3>¿Necesito reservar una cita con anticipación?</h3>
+                        <p>Sí, recomendamos agendar con al menos 24 horas de anticipación a través de nuestro WhatsApp o formulario web, aunque también atendemos urgencias dentales según disponibilidad inmediata.</p>
+                    </article>
+
+                    <article class="seccion-contactanos-item">
+                        <h3>¿Qué métodos de pago aceptan?</h3>
+                        <p>Aceptamos efectivo, todas las tarjetas de débito y crédito, transferencias bancarias y pagos rápidos mediante billeteras digitales como Yape y Plin.</p>
+                    </article>
+
+                    <article class="seccion-contactanos-item">
+                        <h3>¿Realizan diagnósticos y presupuestos en la primera visita?</h3>
+                        <p>Sí, en tu primera consulta realizamos una evaluación clínica integral para entregarte un plan de tratamiento detallado y un presupuesto transparente adaptado a tus necesidades.</p>
+                    </article>
+
+                    <article class="seccion-contactanos-item">
+                        <h3>¿Ofrecen facilidades de pago para tratamientos largos?</h3>
+                        <p>Sí, para procedimientos como ortodoncia, implantes dentales o rehabilitación integral contamos con planes de pago fraccionados en cuotas mensuales sin intereses.</p>
+                    </article>
+
+                    <article class="seccion-contactanos-item">
+                        <h3>¿Atienden a niños y adultos mayores?</h3>
+                        <p>Por supuesto. Contamos con especialistas en odontopediatría para brindar una atención cálida a los más pequeños, así como expertos en rehabilitación enfocados en la comodidad del adulto mayor.</p>
+                    </article>
+
+                    <article class="seccion-contactanos-item">
+                        <h3>¿Qué protocolos de bioseguridad aplican?</h3>
+                        <p>Cumplimos estrictamente con las normas sanitarias vigentes. Todo nuestro instrumental pasa por procesos certificados de desinfección y esterilización en autoclave antes de cada consulta.</p>
+                    </article>
+
+                    <article class="seccion-contactanos-item">
+                        <h3>¿Qué debo hacer en caso de una urgencia dental fuera del horario de atención?</h3>
+                        <p>Contamos con un canal de atención de emergencias coordinado a través de nuestro número de WhatsApp. Puedes escribirnos para recibir orientación inmediata y derivación prioritaria con el especialista de guardia.</p>
+                    </article>
+
+                    <article class="seccion-contactanos-item">
+                        <h3>¿Los implantes dentales requieren algún cuidado especial?</h3>
+                        <p>Requieren exactamente el mismo cuidado que tus dientes naturales: una excelente higiene diaria con cepillado correcto, uso de hilo dental o cepillos interdentales, y visitas de control periódicas para asegurar su durabilidad a largo plazo.</p>
+                    </article>
+
+                    <article class="seccion-contactanos-item">
+                        <h3>¿Los tratamientos de ortodoncia duelen?</h3>
+                        <p>Es normal sentir una ligera molestia o presión durante los primeros días tras la colocación o los ajustes de los brackets o alineadores. Esta sensación es temporal y desaparece rápidamente conforme tus dientes se adaptan.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Mapa de ubicación -->
+        <section id="mapa" class="padding-xl">
+            <h2>Encuéntranos en nuestra sede principal</h2>
+            <h3>Contamos con instalaciones modernas de fácil acceso y estacionamiento privado para nuestros pacientes.</h3>
+            <iframe class="mapa-fluid" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1379.2115808032436!2d-76.99190326109961!3d-12.112190075230073!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9105c7ec729a0fe3%3A0x3563ef5cdd0ed9b!2sC.%20Monte%20Rosa%20120%2C%20Santiago%20de%20Surco%2015038!5e0!3m2!1ses-419!2spe!4v1794537761143!5m2!1ses-419!2spe" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+        </section>
+    </main>
+
+    <section id="politicas">
+        <div class="container">
+            <h2>Política de Privacidad</h2>
+            <p>Última actualización: Noviembre de 2026</p>
+            <span>1. Información que Recopilamos</span>
+            <p>En <b>Clínica Dental Sonrisas</b>, recopilamos información personal básica que nuestros pacientes nos proporcionan voluntariamente al momento de completar nuestros formularios de contacto, reservar citas o registrarse en nuestra plataforma digital (tales como nombres, número telefónico, correo electrónico y motivos de consulta).</p>
+            <span>2. Uso de la Información</span>
+            <p>Los datos suministrados son utilizados exclusivamente para:</p>
+            <p>Coordinar, confirmar y gestionar las citas odontológicas solicitadas.</p>
+            <p>Brindar soporte, resolver dudas y ofrecer seguimiento a los tratamientos médicos.</p>
+            <p>Enviar información relevante sobre promociones, campañas preventivas o avisos institucionales (siempre con el consentimiento del usuario).</p>
+            <span>3. Protección y Seguridad de los Datos</span>
+            <p>Implementamos medidas de seguridad técnicas y organizativas adecuadas para proteger tu información personal contra accesos no autorizados, alteraciones, divulgación o destrucción indebida.</p>
+            <span>4. Compartir Información con Terceros</span>
+            <p>Clínica Dental Sonrisas no vende, comercializa ni transfiere datos personales de sus pacientes a terceros bajo ninguna circunstancia, salvo requerimiento legal u obligación con entidades sanitarias competentes.</p>
+            <span>5. Derechos del Usuario</span>
+            <p>El usuario tiene el derecho de acceder, rectificar o solicitar la eliminación de sus datos personales almacenados en nuestros registros comunicándose directamente a través de nuestros canales oficiales de contacto.</p>
+            <span>6. Términos y Condiciones de Uso</span>
+            <p>El uso de este sitio web y el envío de formularios implican la aceptación de nuestras políticas de atención. Las tarifas y promociones publicadas son referenciales y están sujetas a evaluación clínica previa.</p>
+        </div>
+    </section>
+
+    <!-- Pie de página  -->
+    <footer id="pie">
+        <!-- Parte Superior: Contactos -->
+        <div class="container padding-xl">
+            <div class="row">
+                <div class="logo-footer">
+                    <img src="assets/img/logo-demo.jpg" alt="" class="img-fluid">
+                </div>
+                <div>
+                    <h3>Contacto</h3>
+                    <p>Teléfono: +51 912345678</p>
+                    <p>Correo: citas@clinicadentalsonrisas.com.pe</p>
+                    <p>Dirección: Calle Monte Rosa 120, Surco (Lima, Perú)</p>
+                    <p>Horario: Lun a Sáb: 8:00 am - 8:00 pm</p>
+                </div>
+                <div class="footer-enlaces">
+                    <h3>Enlaces básicos</h3>
+                    <a href="contactanos.html#politicas">Políticas de privacidad</a>
+                    <a href="contactanos.html#politicas">Términos y condiciones</a>
+                </div>
+
+                <div class="footer-enlaces">
+                    <h3>Redes sociales</h3>
+                    <a target="_blank" href="https://facebook.com"> <i class="fa-brands fa-facebook fa-lg" ></i> Facebook</a>
+                    <a target="_blank" href="https://instagram.com"> <i class="fa-brands fa-instagram fa-lg" ></i> Instagram</a>
+                    <a target="_blank" href="https://tiktok.com"> <i class="fa-brands fa-tiktok fa-lg" ></i> Tik Tok</a>
+                    <a target="_blank" href="https://whatsapp.com"> <i class="fa-brands fa-whatsapp fa-lg"></i> WhatsApp</a>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- 8. Barra Inferior: Copyright -->
+        <div class="footer-bar padding-xs">
+            <div class="container">
+                <div>
+                    &copy; 2026 - Clínica Dental Sonrisas. Todos los derechos reservados.
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- Botón scroll-up -->
+    <a class="scroll-up" href="#" title="Volver arriba">
+        <i class="fa-solid fa-angle-up"></i>
+    </a>
+    <!-- Enlazar el HTML con la librería principal de código javascript -->
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

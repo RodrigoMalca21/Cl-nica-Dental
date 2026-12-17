@@ -1,0 +1,234 @@
+<!-- Representa la versión 5 del lenguaje HTML -->
+<!DOCTYPE html>
+
+<!-- Representa la ventana del navegador -->
+<html lang="es">
+
+<!-- Configuración de la página -->
+<head>
+    <!-- Conjunto de caracteres del idioma español -->
+    <meta charset="UTF-8">
+    
+    <!-- Habilita el diseño web CSS responsive -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Título de la pestaña en el navegador -->
+    <title>Clinicadentalsonrisas</title>
+
+    <!-- Enlazar el HTML con la hoja de estilos CSS externa -->
+    <link rel="stylesheet" href="assets/css/styles.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+    <!-- Enlazar el HTML con la librería de iconos de font-awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+
+    <!-- Enlazar el HTML con el favicon -->
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+</head>
+
+<!-- Contenido de la página -->
+<body>
+    <!-- Barra superior (top-bar) -->
+    <header id="top-bar">
+        <div class="container">
+            <!-- Flexbox del top-bar -->
+            <div class="top-bar-flex">
+                <!-- Contactos -->
+                <div class="top-contacto">
+                    <!-- Teléfono -->
+                    <a href="tel:+51912345678">
+                        <i class="fa-solid fa-phone"></i>
+                        (+51) 912-345-678
+                    </a>
+                    <!-- Correo electrónico -->
+                    <a href="mailto:citas@clinicadentalsonrisas.com.pe?subject=Información">
+                        <i class="fa-solid fa-envelope"></i>
+                        citas@clinicadentalsonrisas.com.pe
+                    </a>
+                </div>
+
+                <!-- Redes sociales -->
+                <div class="top-rs">
+                    <a target="_blank" href="https://facebook.com">
+                        <i class="fa-brands fa-facebook fa-xl"></i>
+                    </a>
+                    <a target="_blank" href="https://instagram.com">
+                        <i class="fa-brands fa-instagram fa-xl"></i>
+                    </a>
+                    <a target="_blank" href="https://tiktok.com">
+                        <i class="fa-brands fa-tiktok fa-xl"></i>
+                    </a>
+                    <a target="_blank" href="https://whatsapp.com">
+                        <i class="fa-brands fa-whatsapp fa-xl"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+
+    <!-- Cabecera de página -->
+    <header id="cabecera" class="padding-xs">
+        <div class="container">
+            <div class="nav-bar">
+                <div class="logo-ancho">
+                    <a href="index.html" title="Inicio">
+                        <img class="img-fluid" src="assets/img/logo-demo.jpg" alt="">
+                    </a>
+                </div>
+
+                <!-- Botón hamburguesa (para pantallas móviles) -->
+                <div class="nav-menu-toggle">
+                    <i class="fa-solid fa-bars" title="Menú"></i>
+                </div>
+
+
+                <div class="nav-menu">
+                    <a href="index.html">Inicio</a>
+                    <a href="nosotros.html">Nosotros</a>
+                    <a href="servicios.html">Servicios</a>
+                    <a href="testimonios.html">Testimonios</a>
+                    <a href="blog.html" aria-current="page">Blog</a>
+                    <a href="contactanos.html">Contáctanos</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Contenido principal de la página -->
+    <main>
+        <!-- Sección de título de página -->
+        <section class="page-title">
+            <div class="container">
+                <h1>Blog</h1>
+                <p>Conoce nuestras últimas noticias</p>
+                <nav>
+                    <i class="fa-solid fa-location-dot"></i>
+                    <a href="index.html">Inicio</a> / Blog
+                </nav>
+            </div>
+        </section>
+
+        <section id="blog" class="padding-xl">
+        <div class="container">
+            <h2>Salud y Bienestar Dental</h2>
+            <div class="blog-grid">
+                <article class="blog-item">
+                    <img src="assets/img/imagen1-blog.jpg" class="img-fluid" alt="">
+                    <h3>¿Por qué sangran las encías al cepillarse?</h3>
+                    <span>5 de noviembre de 2026</span>
+                    <p>El sangrado gingival no es normal y suele ser la primera señal de alerta de gingivitis o acumulación de placa bacteriana. Conoce cómo una correcta técnica de cepillado y las limpiezas profesionales preventivas pueden devolverle la salud a tus encías.</p>
+                </article>
+
+                <article class="blog-item">
+                    <img src="assets/img/imagen2-blog.jpg" class="img-fluid" alt="">
+                    <h3>Mitos y verdades sobre el blanqueamiento dental</h3>
+                    <span>2 de noviembre de 2026</span>
+                    <p>¿Los remedios caseros con bicarbonato dañan el esmalte? Desmentimos los mitos más comunes sobre la estética dental y te explicamos en qué consiste un tratamiento de blanqueamiento profesional seguro para conseguir una sonrisa más luminosa sin riesgos.</p>
+                </article>
+
+                <article class="blog-item">
+                    <img src="assets/img/imagen3-blog.jpg" class="img-fluid" alt="">
+                    <h3>Cuidados esenciales después de colocar un implante dental</h3>
+                    <span>28 de octubre de 2026</span>
+                    <p>¿Te has sometido a un tratamiento de implantes o estás pensando en hacerlo? Te compartimos una guía práctica con los cuidados de higiene, pautas de alimentación y recomendaciones médicas clave para asegurar una exitosa osteointegración.</p>
+                </article>
+
+                <article class="blog-item">
+                    <img src="assets/img/imagen4-blog.jpg" class="img-fluid" alt="">
+                    <h3>Importancia de las revisiones dentales cada 6 meses</h3>
+                    <span>25 de octubre de 2026</span>
+                    <p>Visitar al odontólogo de forma preventiva dos veces al año permite detectar problemas incipientes como caries ocultas o desgaste de esmalte antes de que se conviertan en tratamientos complejos y costosos.</p>
+                </article>
+
+                <article class="blog-item">
+                    <img src="assets/img/imagen5-blog.jpg" class="img-fluid" alt="">
+                    <h3>Bruxismo nocturno: causas y férulas de descarga</h3>
+                    <span>20 de octubre de 2026</span>
+                    <p>Si amanece con dolor mandibular o tensión en el cuello, es muy probable que esté rechinando los dientes mientras duerme. Conozca cómo actúan las férulas oclusales personalizadas para proteger sus piezas dentales y relajar la articulación.</p>
+                </article>
+
+                <article class="blog-item">
+                    <img src="assets/img/imagen6-blog.jpg" class="img-fluid" alt="">
+                    <h3>Ortodoncia invisible vs. brackets tradicionales</h3>
+                    <span>15 de octubre de 2026</span>
+                    <p>¿Desea alinear su sonrisa pero le preocupa la estética metálica? Analizamos las ventajas, diferencias de comodidad y tiempos de tratamiento entre los alineadores transparentes removibles y los brackets de toda la vida.</p>
+                </article>
+            </div>
+        </div>
+        </section>
+
+        <!-- Seccion promociones -->
+        <section id="seccion-promociones" class="padding-xl">
+            <div class="container">
+                <h2>Promociones del Mes</h2>
+                <h3>Aprovecha nuestros beneficios exclusivos por tiempo limitado y cuida tu sonrisa al mejor precio.</h3>
+                <div class="seccion-promociones-grid">
+                    <article class="seccion-promociones-item">
+                        <iframe class="video-fluid" width="560" height="315" src="https://www.youtube.com/embed/8WMtT_eKDq4?si=NMGovm8OcAALRj1Q" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    </article>
+                    <article>
+                        <iframe class="video-fluid" width="560" height="315" src="https://www.youtube.com/embed/mRiVhQXyZic?si=gs4i_aubdjzDGFiF" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    </article>
+                    <article>
+                        <iframe class="video-fluid" width="560" height="315" src="https://www.youtube.com/embed/0o-NrNjedEY?si=VB5hJ-F7ZtREtTg2" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+
+
+    <!-- Pie de página  -->
+    <footer id="pie">
+        <!-- Parte Superior: Contactos -->
+        <div class="container padding-xl">
+            <div class="row">
+                <div class="logo-footer">
+                    <img src="assets/img/logo-demo.jpg" alt="" class="img-fluid">
+                </div>
+                <div>
+                    <h3>Contacto</h3>
+                    <p>Teléfono: +51 912345678</p>
+                    <p>Correo: citas@clinicadentalsonrisas.com.pe</p>
+                    <p>Dirección: Calle Monte Rosa 120, Surco (Lima, Perú)</p>
+                    <p>Horario: Lun a Sáb: 8:00 am - 8:00 pm</p>
+                </div>
+                <div class="footer-enlaces">
+                    <h3>Enlaces básicos</h3>
+                    <a href="contactanos.html#politicas">Políticas de privacidad</a>
+                    <a href="contactanos.html#politicas">Términos y condiciones</a>
+                </div>
+
+                <div class="footer-enlaces">
+                    <h3>Redes sociales</h3>
+                    <a target="_blank" href="https://facebook.com"> <i class="fa-brands fa-facebook fa-lg" ></i> Facebook</a>
+                    <a target="_blank" href="https://instagram.com"> <i class="fa-brands fa-instagram fa-lg" ></i> Instagram</a>
+                    <a target="_blank" href="https://tiktok.com"> <i class="fa-brands fa-tiktok fa-lg" ></i> Tik Tok</a>
+                    <a target="_blank" href="https://whatsapp.com"> <i class="fa-brands fa-whatsapp fa-lg"></i> WhatsApp</a>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- 8. Barra Inferior: Copyright -->
+        <div class="footer-bar padding-xs">
+            <div class="container">
+                <div>
+                    &copy; 2026 - Clínica Dental Sonrisas. Todos los derechos reservados.
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- Botón scroll-up -->
+    <a class="scroll-up" href="#" title="Volver arriba">
+        <i class="fa-solid fa-angle-up"></i>
+    </a>
+    <!-- Enlazar el HTML con la librería principal de código javascript -->
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

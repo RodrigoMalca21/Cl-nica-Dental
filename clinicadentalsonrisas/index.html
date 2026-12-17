@@ -1,0 +1,490 @@
+<!-- Representa la versión 5 del lenguaje HTML -->
+<!DOCTYPE html>
+
+<!-- Representa la ventana del navegador -->
+<html lang="es">
+
+<!-- Configuración de la página -->
+<head>
+    <!-- Conjunto de caracteres del idioma español -->
+    <meta charset="UTF-8">
+    
+    <!-- Habilita el diseño web CSS responsive -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Título de la pestaña en el navegador -->
+    <title>Clinicadentalsonrisas</title>
+
+    <!-- Enlazar el HTML con la hoja de estilos CSS externa -->
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <link rel="stylesheet" href="assets/css/carrusel.css">
+
+    <!-- Enlazar el HTML con fuentes externas de Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+    <!-- Enlazar el HTML con la librería de iconos de font-awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+
+    <!-- Enlazar el HTML con el favicon -->
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+</head>
+
+<!-- Contenido de la página -->
+<body>
+    <!-- Barra superior (top-bar) -->
+    <header id="top-bar">
+        <div class="container">
+            <!-- Flexbox del top-bar -->
+            <div class="top-bar-flex">
+                <!-- Contactos -->
+                <div class="top-contacto">
+                    <!-- Teléfono -->
+                    <a href="tel:+51912345678">
+                        <i class="fa-solid fa-phone"></i>
+                        (+51) 912-345-678
+                    </a>
+                    <!-- Correo electrónico -->
+                    <a href="mailto:citas@clinicadentalsonrisas.com.pe?subject=Información">
+                        <i class="fa-solid fa-envelope"></i>
+                        citas@clinicadentalsonrisas.com.pe
+                    </a>
+                </div>
+
+                <!-- Redes sociales -->
+                <div class="top-rs">
+                    <a target="_blank" href="https://facebook.com">
+                        <i class="fa-brands fa-facebook fa-xl"></i>
+                    </a>
+                    <a target="_blank" href="https://instagram.com">
+                        <i class="fa-brands fa-instagram fa-xl"></i>
+                    </a>
+                    <a target="_blank" href="https://tiktok.com">
+                        <i class="fa-brands fa-tiktok fa-xl"></i>
+                    </a>
+                    <a target="_blank" href="https://whatsapp.com">
+                        <i class="fa-brands fa-whatsapp fa-xl"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+
+    <!-- Cabecera de página -->
+    <header id="cabecera" class="padding-xs">
+        <div class="container">
+            <div class="nav-bar">
+                <div class="logo-ancho">
+                    <a href="index.html" title="Inicio">
+                        <img class="img-fluid" src="assets/img/logo-demo.jpg" alt="">
+                    </a>
+                </div>
+
+                <!-- Botón hamburguesa (para pantallas móviles) -->
+                <div class="nav-menu-toggle">
+                    <i class="fa-solid fa-bars" title="Menú"></i>
+                </div>
+
+                
+                <nav class="nav-menu">
+                    <a href="index.html" aria-current="page">Inicio</a>
+                    <a href="nosotros.html">Nosotros</a>
+                    <a href="servicios.html">Servicios</a>
+                    <a href="testimonios.html">Testimonios</a>
+                    <a href="blog.html">Blog</a>
+                    <a href="contactanos.html">Contáctanos</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Contenido principal de la página -->
+    <main>
+        <!-- Sección de carrusel -->
+        <section id="carrusel">
+            
+            <!-- Diapositiva 1 -->
+            <div class="diapositiva activa">
+                <img src="assets/img/slide1.jpg" alt="">
+                <div class="carrusel-texto">
+                    <h2>Cuidamos tu salud bucal</h2>
+                    <p>Especialistas y tecnología de vanguardia al servicio de tu sonrisa.</p>
+                    <a href="contactanos.html">Reserva tu cita</a>
+                </div>
+            </div>
+
+            <!-- Diapositiva 2 -->
+            <div class="diapositiva">
+                <img src="assets/img/slide2.jpg" alt="">
+                <div class="carrusel-texto">
+                    <h2>Sonrisas alineadas y saludables</h2>
+                    <p>Tratamientos personalizados de ortodoncia y diseño de sonrisa.</p>
+                    <a href="servicios.html">Conoce nuestros servicios</a>
+                </div>
+            </div>
+
+            <!-- Diapositiva 3 -->
+            <div class="diapositiva">
+                <img src="assets/img/slide3.jpg" alt="">
+                <div class="carrusel-texto">
+                    <h2>Evalúa tu salud dental</h2>
+                    <p>Programa una consulta de diagnóstico integral con nuestros especialistas.</p>
+                    <a href="contactanos.html">Solicita una evaluación</a>
+                </div>
+            </div>
+
+            <!-- Botones de desplazamiento -->
+            <!-- Botón Anterior -->
+            <button type="button" id="carrusel-anterior" class="carrusel-flecha">
+                <i class="fa-solid fa-chevron-left"></i>
+            </button>
+            
+            <!-- Botón Siguiente -->
+            <button type="button" id="carrusel-siguiente" class="carrusel-flecha">
+                <i class="fa-solid fa-chevron-right"></i>
+            </button>
+
+            <!-- Indicadores (puntos) de páginas -->
+            <div class="carrusel-indicadores">
+                <button type="button" class="carrusel-punto activo"></button>
+                <button type="button" class="carrusel-punto"></button>
+                <button type="button" class="carrusel-punto"></button>
+            </div>
+        </section>
+
+        <!-- Video de portada -->
+        <!-- <section id="portada">
+            <video class="video-fluid" autoplay muted loop >
+                <source src="assets/video/portada.mp4" type="video/mp4">
+            </video>
+
+            <div class="portada-texto">
+                <h1>Cuidamos tu salud dental</h1>
+                <p>Especialistas al cuidado de tus dientes</p>
+                <a href="contactanos.html#registro-contactanos">Reserva una cita</a>
+            </div>
+        </section> -->
+
+
+        <!-- Sobre Nosotros -->
+        <section id="nosotros" class="padding-xl">
+            <div class="container">
+                <div class="row">
+                    <div class="nosotros-col1">
+                        <h2>Sobre Nosotros</h2>
+                        <p>En Clínica Dental Sonrisas, nos apasiona cuidar de tu salud bucal con un enfoque humano, profesional y de vanguardia. Contamos con un equipo de especialistas altamente calificados y tecnología de última generación para garantizar tratamientos seguros, cómodos y de la más alta calidad para ti y toda tu familia. Tu sonrisa es nuestra mejor carta de presentación.</p>
+                        <a href="nosotros.html" class="btn-link">Conoce más sobre nosotros</a>
+                    </div>
+                    <div class="nosotros-col2">
+                        <img src="assets/img/imagen5.jpg" alt="" class="img-fluid">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!--Nuestros Servicios -->
+        <section id="servicios" class="padding-xl">
+            <div class="container">
+                <h2>Nuestros Servicios</h2>
+                <div class="row">
+                    <article>
+                        <img src="assets/img/imagen7.jpg" alt="" class="img-fluid">
+                        <h3>Ortodoncia</h3>
+                        <p>Corregimos la alineación de tus dientes y problemas de mordida mediante brackets estéticos y técnicas avanzadas para devolverte una sonrisa armónica y funcional.</p>
+                        <a href="servicios.html#seccion-servicios">Conocer más</a>
+                    </article>
+                    <article>
+                        <img src="assets/img/imagen8.jpg" alt="" class="img-fluid">
+                        <h3>Blanqueamiento</h3>
+                        <p>Aclara el tono de tus dientes de forma segura y eficaz con nuestros tratamientos estéticos profesionales, eliminando manchas y devolviéndoles su brillo natural.</p>
+                        <a href="servicios.html#seccion-servicios">Conocer más</a>                            
+                    </article>
+                    <article>
+                        <img src="assets/img/imagen3.jpg" alt="" class="img-fluid">
+                        <h3>Limpieza Dental</h3>
+                        <p>Eliminamos el sarro y la placa bacteriana acumulada para prevenir enfermedades en las encías, asegurando una salud bucal óptima y un aliento fresco.</p>
+                        <a href="servicios.html#seccion-servicios">Conocer más</a>                            
+                    </article>
+                    <article>
+                        <img src="assets/img/imagen6.jpg" alt="" class="img-fluid">
+                        <h3>Implantes</h3>
+                        <p>Reemplazamos las piezas dentales perdidas con implantes de titanio de alta durabilidad y apariencia natural, recuperando tu seguridad al masticar y sonreír.</p>
+                        <a href="servicios.html#seccion-servicios">Conocer más</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Galeria flexbox -->
+        <section class="galeria-seccion padding-xl">
+        <div class="container">
+            <h2 class="galeria-titulo">Nuestras Instalaciones</h2>
+            <p class="galeria-subtitulo">Conoce nuestras modernas instalaciones y tecnología de punta.</p>
+        
+            <div class="galeria-flex">
+                <!-- Tarjeta de Imagen 1 -->
+                <div class="galeria-item">
+                    <img src="assets/img/instalaciones-consultorio.jpg" alt="">
+                    <div class="galeria-overlay">
+                        <h3>Consultorio Moderno</h3>
+                    </div>
+                </div>
+            
+                <!-- Tarjeta de Imagen 2 -->
+                <div class="galeria-item">
+                    <img src="assets/img/instalaciones-sala-de-espera-comoda.jpg" alt="">
+                    <div class="galeria-overlay">
+                        <h3>Sala de Espera</h3>
+                    </div>
+                </div>
+            
+                <!-- Tarjeta de Imagen 3 -->
+                <div class="galeria-item">
+                    <img src="assets/img/instalaciones-tecnologia-de-punta.jpg" alt="">
+                    <div class="galeria-overlay">
+                        <h3>Tecnología Avanzada</h3>
+                    </div>
+                </div>
+
+                <!-- Tarjeta de Imagen 4 -->
+                <div class="galeria-item">
+                    <img src="assets/img/instalaciones-area-de-odontopediatria.jpg" alt="">
+                    <div class="galeria-overlay">
+                        <h3>Odontopediatría</h3>
+                    </div>
+                </div>
+
+                <!-- Tarjeta de Imagen 5 -->
+                <div class="galeria-item">
+                    <img src="assets/img/instalaciones-lab-propio.jpg" alt="">
+                    <div class="galeria-overlay">
+                        <h3>Laboratorio Propio</h3>
+                    </div>
+                </div>
+
+                <!-- Tarjeta de Imagen 6 -->
+                <div class="galeria-item">
+                    <img src="assets/img/instalaciones-zona-de-esterilizacion.jpg" alt="">
+                    <div class="galeria-overlay">
+                        <h3>Bioseguridad Garantizada</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </section>
+        
+        <!-- Cliente -->
+        <section id="cliente" class="padding-xl">
+            <div class="container">
+                <div class="row">
+                    <div class="nosotros-col1">
+                        <h2>Nuestros Pacientes</h2>
+                        <p>En Clínica Dental Sonrisas, la satisfacción y salud de nuestros pacientes es nuestra mayor prioridad. Nos esforzamos día a día por brindar una atención odontológica integral, humana y personalizada, utilizando la más alta tecnología para que cada visita sea una experiencia cómoda y segura. Nos motiva devolverte la confianza para sonreír al mundo sin reservas.</p>
+                    </div>
+                    <div class="nosotros-col2">
+                        <img src="assets/img/cliente.jpg" alt="" class="img-fluid">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Especialistas -->
+        <section id="especialistas" class="padding-xl">
+            <div class="container">
+                <div class="row">
+                    <div class="nosotros-col2">
+                        <img src="assets/img/especialistas.jpg" alt="" class="img-fluid">
+                    </div>
+                    <div class="nosotros-col1">
+                        <h2>Especialistas</h2>
+                        <p>Nuestro equipo de especialistas está conformado por odontólogos altamente calificados y en constante actualización. Combinamos experiencia, pasión y tecnología de vanguardia para ofrecerte diagnósticos precisos y tratamientos seguros, garantizando el cuidado óptimo de tu salud bucal en un ambiente cálido y confiable.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Banner -->
+        <section id="banner">
+            <img src="assets/img/banner-demo.jpg" alt="" class="img-fluid">
+        </section>  
+
+        <!-- Tarifario de servicios -->
+        <section id="tarifas" class="padding-xl">
+            <div class="container">
+                <h2 class="padding-xs">Tarifas de Servicios</h2>
+                <!-- Objeto tabla -->
+                <table class="tbl-tarifas">
+                    <!-- Cabecera de tabla -->
+                    <thead>
+                        <tr>
+                            <th>Especialidad</th>
+                            <th>Días de Atención</th>
+                            <th>Horario</th>
+                            <th>Costo Consulta</th>
+                        </tr>
+                    </thead>
+
+                    <!-- Cuerpo de tabla -->
+                    <tbody>
+                        <tr>
+                            <td>Odontología General</td>
+                            <td>Lunes a Sábado</td>
+                            <td>08:00 am - 08:00 pm</td>
+                            <td>S/ 50.00</td>
+                        </tr>
+                        <tr>
+                            <td>Ortodoncia</td>
+                            <td>Lunes, Miércoles y Viernes</td>
+                            <td>09:00 am - 06:00 pm</td>
+                            <td>S/ 80.00</td>
+                        </tr>
+                        <tr>
+                            <td>Endodoncia & Implantes</td>
+                            <td>Martes y Jueves</td>
+                            <td>02:00 pm - 08:00 pm</td>
+                            <td>S/ 100.00</td>
+                        </tr>
+                    </tbody>
+                    <!-- Pie de tabla -->
+                    <tfoot>
+                        <tr>
+                            <td colspan="4">(*) Precios actualizados al 14/10/2026</td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </div>
+        </section>
+        
+        <!-- Promociones del mes -->
+        <section id="promociones" class="padding-xl">
+            <div class="container">
+                <h2>Promociones especiales del mes</h2>
+                <div class="promocion-flex">
+                    <article>
+                        <h3>Ofertas de primavera</h3>
+                        <p>Aprovecha nuestras promociones exclusivas para renovar tu sonrisa esta temporada. Disfruta de un 2x1 en limpieza dental ultrasónica y descuentos especiales en tratamientos de blanqueamiento y ortodoncia. ¡Agenda tu cita hoy y cuida tu salud bucal al mejor precio!</p>
+                        <a href="blog.html#seccion-promociones">Ver más</a>
+                    </article>
+                    <article>
+                        <iframe class="video-fluid" width="560" height="315" src="https://www.youtube.com/embed/8WMtT_eKDq4?si=NMGovm8OcAALRj1Q" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    </article>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Registro de citas -->
+        <section id="citas" class="padding-xl">
+            <div class="container">
+                <h2>Registro de citas</h2>
+                <!-- Objeto formulario -->
+                <form id="form-cita">
+                    <!-- Caja flexbox -->
+                    <div class="form-flex">
+                        <!-- Campos de formulario -->
+                        <!-- Campo Servicio -->
+                        <div class="form-col-50">
+                            <select class="form-control" name="" id="" required>
+                                <option value="" selected hidden>Escoja un Servicio</option>
+                                <option value="S01">Ortodoncia</option>
+                                <option value="S02">Blanquiamiento</option>
+                                <option value="S03">Limpieza Dental</option>
+                                <option value="S04">Implantes</option>
+                            </select>
+                        </div>
+
+                        <!-- Campo Nombre completo -->
+                        <div class="form-col-50">
+                            <input class="form-control" type="text" required placeholder="Nombre completo">
+                        </div>
+                        <!-- Campo Correo electrónico -->
+                        <div class="form-col-50">
+                            <input class="form-control" type="email" required placeholder="Correo electrónico">
+                        </div>
+                        <!-- Campo Teléfono -->
+                        <div class="form-col-50">
+                            <input class="form-control" type="tel" required placeholder="Teléfono: Ej. 987654321">
+                        </div>
+                        <!-- Campo Asunto o Tema -->
+                        <div class="form-col-100">
+                            <input class="form-control" type="text" required placeholder="Asunto">
+                        </div>
+                        <!-- Campo Mensaje -->
+                        <div class="form-col-100">
+                            <textarea class="form-control form-noresize" name="" id="" placeholder="Déjenos su mensaje" required cols="40" rows="6"></textarea>
+                        </div>
+                        <!-- Campo Captcha -->
+                        <div class="form-col-100">
+                            <input class="form-control" type="text" required placeholder="5+4=?">
+                        </div>
+                        <!-- Campo Términos y condiciones -->
+                        <div class="form-col-100">
+                            <input type="checkbox" required>
+                            <label for="">
+                                Declaro expresamente haber leído y aceptado las
+                                <a class="form-link"  href="contactanos.html#politicas">Políticas de Privacidad.</a>
+                            </label>
+                        </div>
+                        <!-- Botón Enviar mensaje -->
+                        <div class="form-col-100">
+                            <button class="form-submit" type="submit">Enviar mensaje</button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Pie de página  -->
+    <footer id="pie">
+        <!-- Parte Superior: Contactos -->
+        <div class="container padding-xl">
+            <div class="row">
+                <div class="logo-footer">
+                    <img src="assets/img/logo-demo.jpg" alt="" class="img-fluid">
+                </div>
+                <div>
+                    <h3>Contacto</h3>
+                    <p>Teléfono: +51 912345678</p>
+                    <p>Correo: citas@clinicadentalsonrisas.com.pe</p>
+                    <p>Dirección: Calle Monte Rosa 120, Surco (Lima, Perú)</p>
+                    <p>Horario: Lun a Sáb: 8:00 am - 8:00 pm</p>
+                </div>
+                <div class="footer-enlaces">
+                    <h3>Enlaces básicos</h3>
+                    <a href="contactanos.html#politicas">Políticas de privacidad</a>
+                    <a href="contactanos.html#politicas">Términos y condiciones</a>
+                </div>
+
+                <div class="footer-enlaces">
+                    <h3>Redes sociales</h3>
+                    <a target="_blank" href="https://facebook.com"> <i class="fa-brands fa-facebook fa-lg" ></i> Facebook</a>
+                    <a target="_blank" href="https://instagram.com"> <i class="fa-brands fa-instagram fa-lg" ></i> Instagram</a>
+                    <a target="_blank" href="https://tiktok.com"> <i class="fa-brands fa-tiktok fa-lg" ></i> Tik Tok</a>
+                    <a target="_blank" href="https://whatsapp.com"> <i class="fa-brands fa-whatsapp fa-lg"></i> WhatsApp</a>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- 8. Barra Inferior: Copyright -->
+        <div class="footer-bar padding-xs">
+            <div class="container">
+                <div>
+                    &copy; 2026 - Clínica Dental Sonrisas. Todos los derechos reservados.
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- Botón scroll-up -->
+    <a class="scroll-up" href="#" title="Volver arriba">
+        <i class="fa-solid fa-angle-up"></i>
+    </a>
+
+    <!-- Enlazar el HTML con la librería principal de código javascript -->
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/carrusel.js"></script>  
+</body>
+</html>

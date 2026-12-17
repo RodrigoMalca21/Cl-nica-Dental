@@ -1,0 +1,246 @@
+<!-- Representa la versión 5 del lenguaje HTML -->
+<!DOCTYPE html>
+
+<!-- Representa la ventana del navegador -->
+<html lang="es">
+
+<!-- Configuración de la página -->
+<head>
+    <!-- Conjunto de caracteres del idioma español -->
+    <meta charset="UTF-8">
+    
+    <!-- Habilita el diseño web CSS responsive -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Título de la pestaña en el navegador -->
+    <title>Clinicadentalsonrisas</title>
+
+    <!-- Enlazar el HTML con la hoja de estilos CSS externa -->
+    <link rel="stylesheet" href="assets/css/styles.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+    <!-- Enlazar el HTML con la librería de iconos de font-awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+
+    <!-- Enlazar el HTML con el favicon -->
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+</head>
+
+<!-- Contenido de la página -->
+<body>
+    <!-- Barra superior (top-bar) -->
+    <header id="top-bar">
+        <div class="container">
+            <!-- Flexbox del top-bar -->
+            <div class="top-bar-flex">
+                <!-- Contactos -->
+                <div class="top-contacto">
+                    <!-- Teléfono -->
+                    <a href="tel:+51912345678">
+                        <i class="fa-solid fa-phone"></i>
+                        (+51) 912-345-678
+                    </a>
+                    <!-- Correo electrónico -->
+                    <a href="mailto:citas@clinicadentalsonrisas.com.pe?subject=Información">
+                        <i class="fa-solid fa-envelope"></i>
+                        citas@clinicadentalsonrisas.com.pe
+                    </a>
+                </div>
+
+                <!-- Redes sociales -->
+                <div class="top-rs">
+                    <a target="_blank" href="https://facebook.com">
+                        <i class="fa-brands fa-facebook fa-xl"></i>
+                    </a>
+                    <a target="_blank" href="https://instagram.com">
+                        <i class="fa-brands fa-instagram fa-xl"></i>
+                    </a>
+                    <a target="_blank" href="https://tiktok.com">
+                        <i class="fa-brands fa-tiktok fa-xl"></i>
+                    </a>
+                    <a target="_blank" href="https://whatsapp.com">
+                        <i class="fa-brands fa-whatsapp fa-xl"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+
+    <!-- Cabecera de página -->
+    <header id="cabecera" class="padding-xs">
+        <div class="container">
+            <div class="nav-bar">
+                <div class="logo-ancho">
+                    <a href="index.html" title="Inicio">
+                        <img class="img-fluid" src="assets/img/logo-demo.jpg" alt="">
+                    </a>
+                </div>
+
+                <!-- Botón hamburguesa (para pantallas móviles) -->
+                <div class="nav-menu-toggle">
+                    <i class="fa-solid fa-bars" title="Menú"></i>
+                </div>
+
+
+                <div class="nav-menu">
+                    <a href="index.html">Inicio</a>
+                    <a href="nosotros.html">Nosotros</a>
+                    <a href="servicios.html" >Servicios</a>
+                    <a href="testimonios.html" aria-current="page">Testimonios</a>
+                    <a href="blog.html">Blog</a>
+                    <a href="contactanos.html">Contáctanos</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Contenido principal de la página -->
+    <main>
+        <!-- Sección de título de página -->
+        <section class="page-title">
+            <div class="container">
+                <h1>Testimonios</h1>
+                <p>Conoce a nuestros clientes</p>
+                <nav>
+                    <i class="fa-solid fa-location-dot"></i>
+                    <a href="index.html">Inicio</a> / Testimonios
+                </nav>
+            </div>
+        </section>        
+
+
+        <section id="testimonios" class="padding-xl">
+            <div class="container">
+                <h2>¿Qué opinan nuestros clientes?</h2>
+                <div class="clientes-grid">
+                    <article class="clientes-item">
+                        <img src="assets/img/testimonio1.jpg" class="img-fluid" alt="">
+                        <h3>Sofía Mendoza</h3>
+                        <p><q><i>Vine a la clínica dental por un diseño de sonrisa y el cambio ha sido increíble para toda mi confianza diaria.</i></q></p>
+                    </article>
+
+                    <article class="clientes-item">
+                        <img src="assets/img/testimonio2.jpg" class="img-fluid" alt="">
+                        <h3>Carlos Ramírez</h3>
+                        <p><q><i>Gracias a la clínica recuperé la funcionalidad y estética completa de mi sonrisa tras una rehabilitación oral. Excelente ambiente y precios.</i></q></p>
+                    </article> 
+
+                    <article class="clientes-item">
+                        <img src="assets/img/testimonio3.jpg" class="img-fluid" alt="">
+                        <h3>Lucía Torres</h3>
+                        <p><q><i>Excelente servicio de limpieza dental y blanqueamiento profundo. Mis dientes lucen muy radiantes, blancos y totalmente naturales siempre.</i></q></p>
+                    </article>
+
+                    <article class="clientes-item">
+                        <img src="assets/img/testimonio4.jpg" class="img-fluid" alt="">
+                        <h3>Jorge Castro</h3>
+                        <p><q><i>Me realizaron una endodoncia de emergencia y la atención rápida evitó el dolor. Agradezco la gran calidad humana de los especialistas.</i></q></p>
+                    </article>
+
+                    <article class="clientes-item">
+                        <img src="assets/img/testimonio5.jpg" class="img-fluid" alt="">
+                        <h3>Mariana Vega</h3>
+                        <p><q><i>Las instalaciones son modernas, impecables y con tecnología avanzada. Me puse implantes dentales y el resultado superó mis expectativas iniciales.</i></q></p>
+                    </article>
+                
+                    <article class="clientes-item">
+                        <img src="assets/img/testimonio6.jpg" class="img-fluid" alt="">
+                        <h3>Diego Fernández</h3>
+                        <p><q><i>Recibí una atención ortodóntica excelente y muy profesional. Hoy puedo lucir una sonrisa perfecta gracias a la dedicación del especialista.</i></q></p>
+                    </article>
+
+                    <article class="clientes-item">
+                        <img src="assets/img/testimonio7.jpg" class="img-fluid" alt="">
+                        <h3>Valeria Castro</h3>
+                        <p><q><i>El blanqueamiento dental superó lo que esperaba. En pocas sesiones noté una diferencia enorme y la atención personal es excelente.</i></q></p>
+                    </article>
+
+                    <article class="clientes-item">
+                        <img src="assets/img/testimonio8.jpg" class="img-fluid" alt="">
+                        <h3>Andrés Morales</h3>
+                        <p><q><i>Excelente clínica dental. Me hicieron una restauración estética y el resultado es tan natural que nadie nota la sutil diferencia.</i></q></p>
+                    </article>
+
+                    <article class="clientes-item">
+                        <img src="assets/img/testimonio9.jpg" class="img-fluid" alt="">
+                        <h3>Camila Paredes</h3>
+                        <p><q><i>La atención en recepción y el diagnóstico médico fueron puntuales y detallados. Me da tranquilidad saber que mi salud está protegida.</i></q></p>
+                    </article>
+
+                    <article class="clientes-item">
+                        <img src="assets/img/testimonio10.jpg" class="img-fluid" alt="">
+                        <h3>Roberto Silva</h3>
+                        <p><q><i>Tenía mucho miedo a ir al dentista, pero el equipo médico me hizo sentir completamente seguro, tranquilo y sin dolor.</i></q></p>
+                    </article>
+
+                    <article class="clientes-item">
+                        <img src="assets/img/testimonio11.jpg" class="img-fluid" alt="">
+                        <h3>Patricia Rojas</h3>
+                        <p><q><i>Los resultados de mis carillas dentales quedaron perfectos. Todo el equipo se preocupa genuinamente por que te sientas muy cómodo siempre.</i></q></p>
+                    </article>
+
+                    <article class="clientes-item">
+                        <img src="assets/img/testimonio12.jpg" class="img-fluid" alt="">
+                        <h3>Fernando Castillo</h3>
+                        <p><q><i>Un servicio de excelencia desde el primer día. Resolvieron un problema complejo en mis encías con un tratamiento periodontal muy efectivo.</i></q></p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Pie de página  -->
+    <footer id="pie">
+        <!-- Parte Superior: Contactos -->
+        <div class="container padding-xl">
+            <div class="row">
+                <div class="logo-footer">
+                    <img src="assets/img/logo-demo.jpg" alt="" class="img-fluid">
+                </div>
+                <div>
+                    <h3>Contacto</h3>
+                    <p>Teléfono: +51 912345678</p>
+                    <p>Correo: citas@clinicadentalsonrisas.com.pe</p>
+                    <p>Dirección: Calle Monte Rosa 120, Surco (Lima, Perú)</p>
+                    <p>Horario: Lun a Sáb: 8:00 am - 8:00 pm</p>
+                </div>
+                <div class="footer-enlaces">
+                    <h3>Enlaces básicos</h3>
+                    <a href="contactanos.html#politicas">Políticas de privacidad</a>
+                    <a href="contactanos.html#politicas">Términos y condiciones</a>
+                </div>
+
+                <div class="footer-enlaces">
+                    <h3>Redes sociales</h3>
+                    <a target="_blank" href="https://facebook.com"> <i class="fa-brands fa-facebook fa-lg" ></i> Facebook</a>
+                    <a target="_blank" href="https://instagram.com"> <i class="fa-brands fa-instagram fa-lg" ></i> Instagram</a>
+                    <a target="_blank" href="https://tiktok.com"> <i class="fa-brands fa-tiktok fa-lg" ></i> Tik Tok</a>
+                    <a target="_blank" href="https://whatsapp.com"> <i class="fa-brands fa-whatsapp fa-lg"></i> WhatsApp</a>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- 8. Barra Inferior: Copyright -->
+        <div class="footer-bar padding-xs">
+            <div class="container">
+                <div>
+                    &copy; 2026 - Clínica Dental Sonrisas. Todos los derechos reservados.
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- Botón scroll-up -->
+    <a class="scroll-up" href="#" title="Volver arriba">
+        <i class="fa-solid fa-angle-up"></i>
+    </a>
+
+    <!-- Enlazar el HTML con la librería principal de código javascript -->
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
